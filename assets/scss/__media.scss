@@ -93,9 +93,6 @@
             }
             .slide-certificate {
                 padding-bottom: 20px;
-                .slide-img {
-                  height: 300px;
-                }
               }
             .slide-btns {
               margin-top: 35px;
@@ -375,7 +372,7 @@
                     width: 15px;
                     height: 15px;
                     border-radius: 4px;
-                    margin-right: 15px;
+                    margin-right: 10px;
                   }
                 }
               }
@@ -515,7 +512,7 @@
 @media (max-width: 576px) {
     main {
         .wrapper {
-            padding: 20px 0 0;
+            padding: 20px 0;
             .elem-imgs {
               img {
                 &:nth-child(1) {
@@ -586,7 +583,7 @@
               }
               .slide-certificate {
                 .slide-img {
-                  height: 200px;
+                  height: 400px;
                 }
               }
               .slide-btns {
@@ -602,7 +599,7 @@
               }
               &:first-child {
                 .slide-btns {
-                  transform: translateX(0);
+                  transform: translateX(0) !important;
                 }
               }
             }
@@ -642,11 +639,11 @@
 }
 
 
-@media (max-width: 420px) {
+@media (max-width: 440px) {
     main {
         .wrapper {
             .trainer-img {
-                width: 92%;
+                width: 95%;
               }
         }
     }
