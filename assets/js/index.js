@@ -14,7 +14,7 @@ var result = new Swiper('.slide-result', {
       slidesPerView: 1,
       spaceBetween: 15,
     },
-    576: {
+    992: {
       slidesPerView: 2,
       spaceBetween: 0,
     },
