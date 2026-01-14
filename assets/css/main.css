@@ -496,6 +496,9 @@ main .box-footer .link-btn {
   main .box-slides .slides-item .slide-certificate {
     padding-bottom: 20px;
   }
+  main .box-slides .slides-item .slide-certificate .slide-img {
+    height: 350px;
+  }
   main .box-slides .slides-item .slide-btns {
     margin-top: 35px;
   }
