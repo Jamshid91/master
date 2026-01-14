@@ -83,11 +83,12 @@ body {
   }
 
   main {
+     
     .link-btn {
       width: 680px;
       height: 160px;
       border-radius: 22px;
-      background: #fff;
+      background-image: linear-gradient(to right, #affa01, #96f929, #7af83f, #5af751, #27f561);
       text-align: center;
       font-size: 40px;
       line-height: 100%;

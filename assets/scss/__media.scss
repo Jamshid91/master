@@ -258,6 +258,7 @@
 
 @media (max-width: 992px) {
     main {
+      overflow: hidden;
         .link-btn {
           width: 400px;
           height: 90px;
@@ -335,6 +336,7 @@
                     overflow: hidden;
                     width: auto;
                     height: auto;
+                    padding: 0;
                   }
                   .swiper-slide-active {
                     transform: none;

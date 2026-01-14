@@ -96,7 +96,7 @@ main .link-btn {
   width: 680px;
   height: 160px;
   border-radius: 22px;
-  background: #fff;
+  background-image: linear-gradient(to right, #affa01, #96f929, #7af83f, #5af751, #27f561);
   text-align: center;
   font-size: 40px;
   line-height: 100%;
@@ -632,6 +632,9 @@ main .box-footer .link-btn {
   }
 }
 @media (max-width: 992px) {
+  main {
+    overflow: hidden;
+  }
   main .link-btn {
     width: 400px;
     height: 90px;
@@ -705,6 +708,7 @@ main .box-footer .link-btn {
     overflow: hidden;
     width: auto;
     height: auto;
+    padding: 0;
   }
   main .box-slides .slides-item .slide .slide-result .swiper-slide-active {
     transform: none;
