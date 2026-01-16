@@ -94,11 +94,10 @@ p {
 
 main .link-btn {
   width: 680px;
-  height: 160px;
-  border-radius: 22px;
-  background-image: linear-gradient(to right, #affa01, #96f929, #7af83f, #5af751, #27f561);
-  text-align: center;
-  font-size: 40px;
+  height: 140px;
+  border-radius: 100px;
+  background: #09E800;
+  font-size: 36px;
   line-height: 100%;
   color: #1C1C1C;
   margin-top: 83px;
@@ -107,10 +106,9 @@ main .link-btn {
   justify-content: center;
   position: relative;
   z-index: 5;
-  box-shadow: 0px 4px 4px 0px rgba(255, 255, 255, 0.7), -8px 8px 4px 0px rgba(0, 0, 0, 0.25);
+  box-shadow: 0px 10px 4px 0px #009900, 0px -10px 4px 0px #21FF21;
 }
 main .link-btn:hover {
-  background: #affa01;
   color: #000;
 }
 main .wrapper {
@@ -139,9 +137,9 @@ main .wrapper .elem-imgs img:nth-child(2) {
   top: 25%;
 }
 main .wrapper .elem-imgs img:nth-child(3) {
-  width: 800px;
-  right: -15%;
-  bottom: -20%;
+  width: 500px;
+  right: -5%;
+  bottom: -5%;
   z-index: 10;
 }
 main .wrapper .rain-img {
@@ -414,8 +412,7 @@ main .box-footer .title-text span {
   color: #cfed89;
 }
 main .box-footer .link-btn {
-  background: #AFFA01;
-  color: #1C1C1C;
+  margin-top: 30px;
 }
 
 @media (max-width: 1600px) {
@@ -435,9 +432,9 @@ main .box-footer .link-btn {
     width: 300px;
   }
   main .wrapper .elem-imgs img:nth-child(3) {
-    width: 500px;
-    right: -8%;
-    bottom: -20%;
+    width: 300px;
+    right: 0%;
+    bottom: -10%;
   }
   main .wrapper .radial-img {
     width: 80%;
@@ -655,7 +652,7 @@ main .box-footer .link-btn {
     top: 25%;
   }
   main .wrapper .elem-imgs img:nth-child(3) {
-    width: 300px;
+    width: 200px;
     right: -5%;
   }
   main .wrapper .radial-img {
@@ -789,8 +786,7 @@ main .box-footer .link-btn {
   main .link-btn {
     width: 320px;
     height: 70px;
-    font-size: 16px;
-    border-radius: 16px;
+    font-size: 18px;
     margin-top: 50px;
   }
   main .wrapper .trainer-img {
@@ -840,7 +836,7 @@ main .box-footer .link-btn {
     font-size: 20px;
   }
   main .box-footer .link-btn {
-    margin-top: 20px;
+    margin-top: 40px;
   }
 }
 @media (max-width: 576px) {
@@ -855,12 +851,14 @@ main .box-footer .link-btn {
     top: 22%;
   }
   main .wrapper .elem-imgs img:nth-child(3) {
-    width: 200px;
-    right: -17%;
-    bottom: 0;
+    width: 130px;
+    right: -5%;
+    bottom: 8%;
   }
   main .wrapper .link-btn {
     width: 100%;
+    position: relative;
+    z-index: 50;
   }
   main .wrapper .trainer-img {
     width: 80%;

@@ -86,11 +86,10 @@ body {
      
     .link-btn {
       width: 680px;
-      height: 160px;
-      border-radius: 22px;
-      background-image: linear-gradient(to right, #affa01, #96f929, #7af83f, #5af751, #27f561);
-      text-align: center;
-      font-size: 40px;
+      height: 140px;
+      border-radius: 100px;
+      background: #09E800;
+      font-size: 36px;
       line-height: 100%;
       color: #1C1C1C;
       margin-top: 83px;
@@ -99,10 +98,9 @@ body {
       justify-content: center;
       position: relative;
       z-index: 5;
-      box-shadow: 0px 4px 4px 0px rgba(255, 255, 255, 0.7),
-                  -8px 8px 4px 0px rgba(0, 0, 0, 0.25);
+      box-shadow: 0px 10px 4px 0px #009900,
+                  0px -10px 4px 0px #21FF21;
       &:hover {
-        background: #affa01;
         color: #000;
       }
     }
@@ -131,9 +129,9 @@ body {
             top: 25%;
           }
           &:nth-child(3) {
-            width: 800px;
-            right: -15%;
-            bottom: -20%;
+            width: 500px;
+            right: -5%;
+            bottom: -5%;
             z-index: 10;
           }
         }
@@ -422,9 +420,9 @@ body {
           color: #cfed89;
         }
       }
+
       .link-btn {
-        background: #AFFA01;
-        color: #1C1C1C;
+        margin-top: 30px;
       }
     }
   }
